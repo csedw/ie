@@ -1,0 +1,37 @@
+{
+  "name": "@ie-compat/babel",
+  "version": "0.1.0",
+  "description": "Babel preset — 将现代JS编译为IE6-11兼容代码",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc -w"
+  },
+  "dependencies": {
+    "@babel/plugin-transform-for-of": "^7.23.0",
+    "@babel/plugin-transform-template-literals": "^7.23.0",
+    "@babel/plugin-transform-classes": "^7.23.0",
+    "@babel/plugin-transform-destructuring": "^7.23.0",
+    "@babel/plugin-transform-arrow-functions": "^7.23.0",
+    "@babel/plugin-transform-block-scoping": "^7.23.0",
+    "@babel/plugin-transform-modules-commonjs": "^7.23.0",
+    "core-js": "^3.36.0"
+  },
+  "peerDependencies": {
+    "@babel/core": "^7.23.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.23.0",
+    "@ie-compat/shared": "*"
+  }
+}

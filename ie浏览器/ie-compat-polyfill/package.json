@@ -1,0 +1,35 @@
+{
+  "name": "ie-compat-polyfill",
+  "version": "0.1.0",
+  "private": true,
+  "description": "一键适配 IE6-11 的构建工具插件 + 运行时 polyfill 套装",
+  "scripts": {
+    "build": "tsc -b && npm run build:runtime",
+    "build:runtime": "rollup -c packages/runtime/rollup.config.mjs",
+    "dev": "tsc -b -w",
+    "lint": "eslint packages --ext .ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "release": "changeset publish"
+  },
+  "workspaces": [
+    "packages/shared",
+    "packages/runtime",
+    "packages/postcss",
+    "packages/babel",
+    "packages/webpack-plugin",
+    "packages/vite-plugin"
+  ],
+  "devDependencies": {
+    "@changesets/cli": "^2.27.0",
+    "@rollup/plugin-terser": "^0.4.4",
+    "@rollup/plugin-typescript": "^11.1.6",
+    "@types/node": "^20.11.0",
+    "eslint": "^8.56.0",
+    "@typescript-eslint/eslint-plugin": "^6.19.0",
+    "@typescript-eslint/parser": "^6.19.0",
+    "rollup": "^4.12.0",
+    "typescript": "^5.3.3",
+    "vitest": "^1.2.0"
+  }
+}

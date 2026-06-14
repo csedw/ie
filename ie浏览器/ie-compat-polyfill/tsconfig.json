@@ -1,0 +1,11 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/shared" },
+    { "path": "packages/runtime" },
+    { "path": "packages/postcss" },
+    { "path": "packages/babel" },
+    { "path": "packages/webpack-plugin" },
+    { "path": "packages/vite-plugin" }
+  ]
+}

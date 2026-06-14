@@ -1,0 +1,28 @@
+{
+  "name": "@ie-compat/runtime",
+  "version": "0.1.0",
+  "description": "IE浏览器运行时检测和按需polyfill加载",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "rollup -c rollup.config.mjs",
+    "dev": "rollup -c rollup.config.mjs -w"
+  },
+  "dependencies": {
+    "core-js": "^3.36.0",
+    "whatwg-fetch": "^3.6.20",
+    "url-polyfill": "^1.1.12"
+  },
+  "devDependencies": {
+    "@ie-compat/shared": "*"
+  }
+}

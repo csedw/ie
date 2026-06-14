@@ -1,0 +1,21 @@
+{
+  "name": "@ie-compat/shared",
+  "version": "0.1.0",
+  "private": false,
+  "description": "IE兼容包内部共享类型和常量",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc -w"
+  }
+}

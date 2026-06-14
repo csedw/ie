@@ -1,0 +1,30 @@
+{
+  "name": "@ie-compat/postcss",
+  "version": "0.1.0",
+  "description": "PostCSS 插件 — 自动将现代 CSS 转换为 IE6-11 兼容写法",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc -w"
+  },
+  "dependencies": {
+    "postcss-value-parser": "^4.2.0"
+  },
+  "peerDependencies": {
+    "postcss": "^8.4.0"
+  },
+  "devDependencies": {
+    "@ie-compat/shared": "*",
+    "postcss": "^8.4.33"
+  }
+}
